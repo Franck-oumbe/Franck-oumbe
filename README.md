@@ -58,7 +58,7 @@ Key implementations:
 ---
 ## 🎓 Education
 
--Northern Virginia Community College (NOVA)
+- Northern Virginia Community College (NOVA)
 Associate of Applied Science (AAS)  
 Information Technology – Cloud Computing Specialization
 Expected Graduation: May 2028
